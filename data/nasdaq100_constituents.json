@@ -18,12 +18,6 @@
     "GICS_Sub_Industry":"Diversified Commercial Services"
   },
   {
-    "Ticker":"ALNY",
-    "Company":"Alnylam Pharmaceuticals",
-    "GICS_Sector":"Health Care",
-    "GICS_Sub_Industry":"Biotechnology"
-  },
-  {
     "Ticker":"GOOGL",
     "Company":"Alphabet Inc. (Class A)",
     "GICS_Sector":"Technology",
@@ -58,6 +52,12 @@
     "Company":"Analog Devices",
     "GICS_Sector":"Technology",
     "GICS_Sub_Industry":"Semiconductors"
+  },
+  {
+    "Ticker":"ANT",
+    "Company":"Anthropic",
+    "GICS_Sector":"Technology",
+    "GICS_Sub_Industry":"Software"
   },
   {
     "Ticker":"AAPL",
@@ -174,12 +174,6 @@
     "GICS_Sub_Industry":"Retail"
   },
   {
-    "Ticker":"CRWV",
-    "Company":"CoreWeave",
-    "GICS_Sector":"Technology",
-    "GICS_Sub_Industry":"Computer Services"
-  },
-  {
     "Ticker":"COST",
     "Company":"Costco",
     "GICS_Sector":"Consumer Discretionary",
@@ -202,12 +196,6 @@
     "Company":"Datadog",
     "GICS_Sector":"Technology",
     "GICS_Sub_Industry":"Software"
-  },
-  {
-    "Ticker":"DXCM",
-    "Company":"DexCom",
-    "GICS_Sector":"Health Care",
-    "GICS_Sub_Industry":"Medical\/Dental Instruments"
   },
   {
     "Ticker":"FANG",
@@ -252,10 +240,22 @@
     "GICS_Sub_Industry":"Medical Electronics"
   },
   {
+    "Ticker":"GM",
+    "Company":"General Motors",
+    "GICS_Sector":"Consumer Discretionary",
+    "GICS_Sub_Industry":"Automobiles"
+  },
+  {
     "Ticker":"GILD",
     "Company":"Gilead Sciences",
     "GICS_Sector":"Health Care",
     "GICS_Sub_Industry":"Biotechnology"
+  },
+  {
+    "Ticker":"HLT",
+    "Company":"Hilton Worldwide",
+    "GICS_Sector":"Consumer Discretionary",
+    "GICS_Sub_Industry":"Hotels and Motels"
   },
   {
     "Ticker":"HONA",
@@ -300,6 +300,12 @@
     "GICS_Sub_Industry":"Soft Drinks"
   },
   {
+    "Ticker":"KMB",
+    "Company":"Kimberly-Clark",
+    "GICS_Sector":"Consumer Staples",
+    "GICS_Sub_Industry":"Personal Products"
+  },
+  {
     "Ticker":"KLAC",
     "Company":"KLA Corporation",
     "GICS_Sector":"Technology",
@@ -327,13 +333,19 @@
     "Ticker":"MAR",
     "Company":"Marriott International",
     "GICS_Sector":"Consumer Discretionary",
-    "GICS_Sub_Industry":"Hotels\/Resorts"
+    "GICS_Sub_Industry":"Hotels and Motels"
   },
   {
     "Ticker":"MRVL",
     "Company":"Marvell Technology",
     "GICS_Sector":"Technology",
     "GICS_Sub_Industry":"Semiconductors"
+  },
+  {
+    "Ticker":"MDLN",
+    "Company":"Medline Inc.",
+    "GICS_Sector":"Health Care",
+    "GICS_Sub_Industry":"Medical Equipment"
   },
   {
     "Ticker":"MELI",
@@ -346,12 +358,6 @@
     "Company":"Meta Platforms",
     "GICS_Sector":"Technology",
     "GICS_Sub_Industry":"Software"
-  },
-  {
-    "Ticker":"MCHP",
-    "Company":"Microchip Technology",
-    "GICS_Sector":"Technology",
-    "GICS_Sub_Industry":"Semiconductors"
   },
   {
     "Ticker":"MU",
@@ -424,12 +430,6 @@
     "Company":"O'Reilly Automotive",
     "GICS_Sector":"Consumer Discretionary",
     "GICS_Sub_Industry":"Specialty Retailers"
-  },
-  {
-    "Ticker":"ODFL",
-    "Company":"Old Dominion Freight Line",
-    "GICS_Sector":"Industrials",
-    "GICS_Sub_Industry":"Trucking"
   },
   {
     "Ticker":"PCAR",
@@ -561,7 +561,7 @@
     "Ticker":"TSLA",
     "Company":"Tesla, Inc.",
     "GICS_Sector":"Consumer Discretionary",
-    "GICS_Sub_Industry":"Automobiles & Parts"
+    "GICS_Sub_Industry":"Automobiles"
   },
   {
     "Ticker":"TXN",
