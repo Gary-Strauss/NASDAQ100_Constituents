@@ -100,17 +100,19 @@ data = response.json()
 The extracted data contains the following columns:
 - **Ticker**: Company stock symbol
 - **Company**: Full company name
-- **GICS_Sector**: Global Industry Classification Standard sector
-- **GICS_Sub_Industry**: GICS sub-industry
+- **GICS_Sector**: Industry, from Wikipedia's "ICB Industry" column
+- **GICS_Sub_Industry**: Subsector, from Wikipedia's "ICB Subsector" column
+
+> **Note:** Despite the column names, the values are currently **not GICS**. Wikipedia's list now uses the Industry Classification Benchmark (ICB), and the tool copies its labels unchanged. The column names are kept so existing integrations continue to work. Do not join these columns with GICS data: for example, Meta Platforms is "Technology" here but "Communication Services" under GICS.
 
 ## Sample Data
 
 The tool currently extracts 101 companies, including:
-- Apple Inc. (AAPL) - Information Technology
-- Microsoft (MSFT) - Information Technology
+- Apple Inc. (AAPL) - Technology
+- Microsoft (MSFT) - Technology
 - Amazon (AMZN) - Consumer Discretionary
-- Nvidia (NVDA) - Information Technology
-- Meta Platforms (META) - Communication Services
+- Nvidia (NVDA) - Technology
+- Meta Platforms (META) - Technology
 
 ## Technical Details
 
